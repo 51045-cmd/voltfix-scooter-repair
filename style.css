@@ -191,8 +191,7 @@ h3 {
   justify-content: space-between;
   gap: 1rem;
   padding: 0.75rem var(--page-pad);
-  background: color-mix(in srgb, var(--surface) 88%, transparent);
-  backdrop-filter: blur(0.75rem);
+  background: var(--surface);   /* no backdrop-filter here: it would trap the fixed CTA inside the header */
   border-bottom: 0.0625rem solid var(--border);
 }
 
@@ -837,6 +836,12 @@ h3 {
 @media (min-width: 1024px) {
   body {
     padding-bottom: 0;
+  }
+
+  /* Frosted header only on desktop, where the CTA is no longer position: fixed */
+  .site-header {
+    background: color-mix(in srgb, var(--surface) 88%, transparent);
+    backdrop-filter: blur(0.75rem);
   }
 
   /* Burger disappears, nav becomes a horizontal flex row */
