@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VoltFix — electric scooter repair workshop. Batteries, controllers and brakes fixed in 30 minutes with a warranty. Free courier pickup.">
+  <meta name="theme-color" content="#0B1220">
+  <title>VoltFix — Electric Scooter Repair Workshop</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="images/hero-repair-800.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Theme inversion switch: the checkbox lives at the top of <body> so CSS can read its state;
+       its visible label is in the footer (pure CSS, no JavaScript) -->
+  <input type="checkbox" id="theme-toggle" class="visually-hidden" aria-label="Invert colour theme">
+
+  <!-- ========== 1. HEADER / NAV ========== -->
+  <header class="site-header">
+    <a href="#top" class="logo" aria-label="VoltFix — home">
+      <img src="images/logo.svg" alt="" width="40" height="40">
+      <span>Volt<strong>Fix</strong></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle visually-hidden" aria-label="Open menu">
+      <label for="menu-toggle" class="burger" aria-hidden="true">
+        <span></span>
+      </label>
+      <ul class="nav-list">
+        <li><a href="#breakdowns">Breakdowns</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#warranty">Warranty</a></li>
+        <li class="nav-phone"><a href="tel:+77010000000">+7 701 000 00 00</a></li>
+      </ul>
+    </nav>
+
+    <address class="header-contact">
+      <a href="tel:+77010000000">+7 701 000 00 00</a>
+      <small>Daily 09:00–21:00</small>
+    </address>
+
+    <!-- Accent button: on phones it becomes a fixed bar in the Thumb Zone -->
+    <a href="tel:+77010000000" class="btn btn-urgent">
+      <img src="images/clock.svg" alt="" width="24" height="24">
+      Urgent Master Call
+    </a>
+  </header>
+
+  <main id="top">
+    <!-- ========== 2. HERO ========== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">Electric scooter repair workshop</p>
+      <h1 id="hero-title">We Will Fix Your Electric Scooter in <mark>30&nbsp;Minutes</mark> with a Warranty</h1>
+      <p class="hero-lead">Batteries, controllers, motors and brakes. Fixed prices, free diagnostics and a courier who picks up your scooter and brings it back.</p>
+      <a href="#order" class="btn btn-primary">
+        <img src="images/courier.svg" alt="" width="24" height="24">
+        Call a Courier
+      </a>
+      <ul class="hero-facts">
+        <li><strong>30 min</strong> typical repair</li>
+        <li><strong>up to 12 mo</strong> warranty</li>
+        <li><strong>0 ₸</strong> diagnostics</li>
+      </ul>
+    </section>
+
+    <!-- ========== 3. GRID SECTION: price list of typical defects ========== -->
+    <section id="breakdowns" class="section" aria-labelledby="breakdowns-title">
+      <header class="section-head">
+        <p class="eyebrow">Price list</p>
+        <h2 id="breakdowns-title">Typical breakdowns</h2>
+        <p>Fixed price and fixed deadline. Spare parts are included in the price.</p>
+      </header>
+
+      <ul class="price-grid" role="list">
+        <li>
+          <article class="card">
+            <img src="images/battery.svg" alt="" width="48" height="48">
+            <h3>Battery</h3>
+            <p>Cell balancing, BMS board replacement, charging port repair.</p>
+            <dl>
+              <dt>Price</dt><dd>18 000 ₸</dd>
+              <dt>Deadline</dt><dd>2 hours</dd>
+              <dt>Warranty</dt><dd>6 months</dd>
+            </dl>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <img src="images/controller.svg" alt="" width="48" height="48">
+            <h3>Controller</h3>
+            <p>Controller replacement or MOSFET repair, error codes cleared.</p>
+            <dl>
+              <dt>Price</dt><dd>22 000 ₸</dd>
+              <dt>Deadline</dt><dd>1 hour</dd>
+              <dt>Warranty</dt><dd>6 months</dd>
+            </dl>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <img src="images/brake.svg" alt="" width="48" height="48">
+            <h3>Braking system</h3>
+            <p>New brake pads, disc alignment, cable and E-ABS adjustment.</p>
+            <dl>
+              <dt>Price</dt><dd>6 000 ₸</dd>
+              <dt>Deadline</dt><dd>30 min</dd>
+              <dt>Warranty</dt><dd>3 months</dd>
+            </dl>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <img src="images/motor.svg" alt="" width="48" height="48">
+            <h3>Hub motor</h3>
+            <p>Bearing replacement, hall sensor repair, phase wire fix.</p>
+            <dl>
+              <dt>Price</dt><dd>14 000 ₸</dd>
+              <dt>Deadline</dt><dd>90 min</dd>
+              <dt>Warranty</dt><dd>6 months</dd>
+            </dl>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <img src="images/tire.svg" alt="" width="48" height="48">
+            <h3>Tyres &amp; tubes</h3>
+            <p>Puncture repair, tube or solid tyre replacement, rim check.</p>
+            <dl>
+              <dt>Price</dt><dd>5 000 ₸</dd>
+              <dt>Deadline</dt><dd>30 min</dd>
+              <dt>Warranty</dt><dd>1 month</dd>
+            </dl>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <img src="images/wiring.svg" alt="" width="48" height="48">
+            <h3>Wiring &amp; display</h3>
+            <p>Connector re-soldering, throttle and display replacement.</p>
+            <dl>
+              <dt>Price</dt><dd>8 000 ₸</dd>
+              <dt>Deadline</dt><dd>45 min</dd>
+              <dt>Warranty</dt><dd>3 months</dd>
+            </dl>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ========== Tariffs ========== -->
+    <section id="prices" class="section section-alt" aria-labelledby="prices-title">
+      <header class="section-head">
+        <p class="eyebrow">Tariffs</p>
+        <h2 id="prices-title">Choose how fast you need it</h2>
+      </header>
+
+      <ul class="tariff-grid" role="list">
+        <li>
+          <article class="tariff">
+            <h3>Standard</h3>
+            <p class="tariff-price">0 ₸ <small>+ repair</small></p>
+            <ul>
+              <li>Free diagnostics</li>
+              <li>Repair within 24 hours</li>
+              <li>Drop-off at the workshop</li>
+            </ul>
+          </article>
+        </li>
+        <li>
+          <article class="tariff tariff-featured">
+            <h3>Express 30</h3>
+            <p class="tariff-price">+3 000 ₸ <small>+ repair</small></p>
+            <ul>
+              <li>Repair while you wait</li>
+              <li>Priority in the queue</li>
+              <li>Coffee on the house</li>
+            </ul>
+          </article>
+        </li>
+        <li>
+          <article class="tariff">
+            <h3>Courier</h3>
+            <p class="tariff-price">2 000 ₸ <small>both ways</small></p>
+            <ul>
+              <li>Pickup in 60 minutes</li>
+              <li>Insured transport</li>
+              <li>Free for orders over 20 000 ₸</li>
+            </ul>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ========== Warranty & courier logistics ========== -->
+    <section id="warranty" class="section warranty" aria-labelledby="warranty-title">
+      <article class="warranty-info">
+        <img src="images/shield.svg" alt="" width="56" height="56">
+        <h2 id="warranty-title">Written warranty up to 12 months</h2>
+        <p>Every repair comes with a warranty card. Warranty periods: battery and controller — 6 months, full battery pack replacement — 12 months, brakes and wiring — 3 months, tyres — 1 month. If the same defect returns, we fix it for free.</p>
+      </article>
+
+      <article class="courier-steps">
+        <h3>How the courier service works</h3>
+        <ol>
+          <li><strong>Request</strong> Leave a request in the form or call us.</li>
+          <li><strong>Pickup</strong> The courier collects the scooter within 60 minutes.</li>
+          <li><strong>Repair</strong> We agree the price by phone before any work.</li>
+          <li><strong>Return</strong> The scooter is delivered back with a warranty card.</li>
+        </ol>
+      </article>
+    </section>
+
+    <!-- ========== 4. FEEDBACK / CALCULATION FORM ========== -->
+    <section id="order" class="section order" aria-labelledby="order-title">
+      <header class="section-head">
+        <p class="eyebrow">Repair estimate</p>
+        <h2 id="order-title">Get a price in 10 minutes</h2>
+        <p>Describe the problem and a master will call you back with an exact price and deadline.</p>
+      </header>
+
+      <form class="order-form" action="#sent" method="get">
+        <p class="field">
+          <label for="model">Scooter Make/Model</label>
+          <input type="text" id="model" name="model" placeholder="e.g. Xiaomi Mi Pro 2" required minlength="2" maxlength="60" autocomplete="off">
+          <small class="hint">Enter at least 2 characters.</small>
+        </p>
+        <p class="field">
+          <label for="phone">Owner's Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 701 123 45 67" required pattern="\+?[0-9\s\-\(\)]{10,18}" autocomplete="tel" inputmode="tel">
+          <small class="hint">10–18 digits, e.g. +7 701 123 45 67.</small>
+        </p>
+        <p class="field">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="name@mail.kz" required autocomplete="email">
+          <small class="hint">Enter a valid e-mail address.</small>
+        </p>
+        <p class="field field-wide">
+          <label for="defect">Defect Description</label>
+          <textarea id="defect" name="defect" rows="4" placeholder="What happened? Error code, noises, when it started…" required minlength="10" maxlength="600"></textarea>
+          <small class="hint">At least 10 characters.</small>
+        </p>
+        <p class="field-wide form-actions">
+          <button type="submit" class="btn btn-primary">Calculate repair cost</button>
+          <small>By sending the form you agree to the processing of personal data.</small>
+        </p>
+      </form>
+
+      <aside id="sent" class="sent-message" role="status">
+        <h3>Thank you! Request received.</h3>
+        <p>A master will call you back within 10 minutes.</p>
+      </aside>
+    </section>
+  </main>
+
+  <!-- ========== 5. FOOTER ========== -->
+  <footer class="site-footer">
+    <section class="footer-block" aria-labelledby="f-contacts">
+      <h2 id="f-contacts">Workshop</h2>
+      <address>
+        12 Abai Avenue, Almaty<br>
+        <a href="tel:+77010000000">+7 701 000 00 00</a><br>
+        <a href="mailto:service@voltfix.kz">service@voltfix.kz</a>
+      </address>
+    </section>
+
+    <section class="footer-block" aria-labelledby="f-hours">
+      <h2 id="f-hours">Reception schedule</h2>
+      <dl class="schedule">
+        <dt>Mon–Fri</dt><dd>09:00–21:00</dd>
+        <dt>Sat–Sun</dt><dd>10:00–19:00</dd>
+        <dt>Courier</dt><dd>09:00–20:00</dd>
+      </dl>
+    </section>
+
+    <nav class="footer-block" aria-labelledby="f-nav">
+      <h2 id="f-nav">Navigation</h2>
+      <ul>
+        <li><a href="#breakdowns">Breakdowns</a></li>
+        <li><a href="#prices">Prices</a></li>
+        <li><a href="#warranty">Warranty</a></li>
+        <li><a href="#order">Repair estimate</a></li>
+      </ul>
+    </nav>
+
+    <section class="footer-block" aria-labelledby="f-theme">
+      <h2 id="f-theme">Theme</h2>
+      <label for="theme-toggle" class="theme-switch">
+        <span class="switch-track"><span class="switch-thumb"></span></span>
+        <span class="switch-text">Invert theme</span>
+      </label>
+      <p class="signal"><span class="signal-dot"></span> Masters online now</p>
+    </section>
+
+    <p class="legal">© 2026 VoltFix. Sole proprietor “VoltFix Service”, BIN 000000000000. Prices are shown in tenge and include VAT. <a href="#top">Back to top ↑</a></p>
+  </footer>
+</body>
+</html>
